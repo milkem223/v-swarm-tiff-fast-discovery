@@ -1,0 +1,17 @@
+--- a/vc_reader/src/cpp/sources/surface_reader.cpp
++++ b/vc_reader/src/cpp/sources/surface_reader.cpp
+@@ -444,10 +444,10 @@
+         request.levels = {grid::levelFromMap(*array, elementOf(dtype), map)};
+         request.order = target.order;
+         request.offsets = layers;
+-        // Account for an additional bounded cache, using no more than an eighth
+-        // of the configured working estimate (and at most 8 MiB). Fall back to
+-        // the draft's original channel loop when the cache cannot be admitted.
+-        const auto geometryBudget = std::min<std::size_t>(s.workBytes / 8, 8u << 20);
++        // Bound the additional geometry cache by the configured work estimate.
++        // Allow the default 1024-square, zero-offset CPU raster with sufficient
++        // budget, while preserving the smaller-budget and over-limit fallback.
++        const auto geometryBudget = std::min<std::size_t>(s.workBytes / 8, 16u << 20);
+         const bool prepared = perChannel && channels > 1 && s.backend == "cpu" &&
+             grid::samplePreparedChannels(*surface, raster, request, channels, channelLast,
+                                          geometryBudget, values.data(), level.data());

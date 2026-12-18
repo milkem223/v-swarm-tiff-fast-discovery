@@ -1,0 +1,12 @@
+--- a/vesuvius/src/vesuvius/models/preprocessing/pack_tifs_to_sparse_zarr.py
++++ b/vesuvius/src/vesuvius/models/preprocessing/pack_tifs_to_sparse_zarr.py
+@@ -223,6 +223,9 @@
+ 
+     # Sort by index to maintain consistent ordering
+     samples.sort(key=lambda s: s.index)
++    # Missing labels are skipped; packed positions must be dense.
++    for packed_index, sample in enumerate(samples):
++        sample.index = packed_index
+ 
+     return samples
+ 

@@ -1,0 +1,130 @@
+{
+  "rows": [
+    {
+      "scroll": "PHerc0841",
+      "case": "one_layer",
+      "all_outputs_exact": true,
+      "identity": {
+        "contrast_hash": "d23c7b6681409fc6b3651085436bb25de0d58e750788514d50d7eeb7eb96dd4e",
+        "ct_hash": "0651ec65298daf02c9bb9007af9476962e5656ffa14261a2ec1c16a882603584",
+        "mask_hash": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "png_hash": "944ee88048c24d9457f47dac3f8f61e41559bb4d1635d6b44d955f8b309451d4",
+        "shape": [
+          8,
+          1,
+          128,
+          128
+        ],
+        "valid_pixels_layers": 16384
+      },
+      "render_ms": {
+        "draft_median": 13.0586015,
+        "candidate_median": 8.078539,
+        "reduction_percent": 38.13626214108763,
+        "n_per_arm": 10
+      },
+      "render_to_png_ms": {
+        "draft_median": 15.9464635,
+        "candidate_median": 11.040209,
+        "reduction_percent": 30.767038095938947,
+        "n_per_arm": 10
+      }
+    },
+    {
+      "scroll": "PHerc0841",
+      "case": "three_layers",
+      "all_outputs_exact": true,
+      "identity": {
+        "contrast_hash": "4603fbfe328fc17bc2543d05604b600f53dbc2aa9ef57f57467d67f377f213c4",
+        "ct_hash": "796eacc8990fb8fe67646acab9c08f105ea918ff242b0040342fb1767ddec6f4",
+        "mask_hash": "47eda198d99419c3aa80cb0420bcdf4f707a5238567cdeb4c621c2a8215e328c",
+        "png_hash": "944ee88048c24d9457f47dac3f8f61e41559bb4d1635d6b44d955f8b309451d4",
+        "shape": [
+          8,
+          3,
+          128,
+          128
+        ],
+        "valid_pixels_layers": 49152
+      },
+      "render_ms": {
+        "draft_median": 23.1644075,
+        "candidate_median": 18.1958475,
+        "reduction_percent": 21.4491132570518,
+        "n_per_arm": 10
+      },
+      "render_to_png_ms": {
+        "draft_median": 26.4444035,
+        "candidate_median": 21.485108,
+        "reduction_percent": 18.75366748204398,
+        "n_per_arm": 10
+      }
+    },
+    {
+      "scroll": "PHerc0139",
+      "case": "one_layer",
+      "all_outputs_exact": true,
+      "identity": {
+        "contrast_hash": "5c8c9010c99e8c57671aa20812c74c9a0a49e66f0efd2fc1be13180f0ca61263",
+        "ct_hash": "4ffd0c9c96851230dbda9b6b2126e29b23b617466254ab02bfc786df9fe9e6b4",
+        "mask_hash": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+        "png_hash": "549c94b1c645eec6742468766ba62a8be975137dbfcaffb7bc8f40617d2206de",
+        "shape": [
+          8,
+          1,
+          128,
+          128
+        ],
+        "valid_pixels_layers": 16384
+      },
+      "render_ms": {
+        "draft_median": 11.690066999999999,
+        "candidate_median": 8.0941645,
+        "reduction_percent": 30.760324128167948,
+        "n_per_arm": 10
+      },
+      "render_to_png_ms": {
+        "draft_median": 14.548521000000001,
+        "candidate_median": 11.0592545,
+        "reduction_percent": 23.983650984179082,
+        "n_per_arm": 10
+      }
+    },
+    {
+      "scroll": "PHerc0139",
+      "case": "three_layers",
+      "all_outputs_exact": true,
+      "identity": {
+        "contrast_hash": "9243d71ee917247f81182e5553562ed3f0ac0c457f4cdea952b63dbf60ed3a2f",
+        "ct_hash": "9196fc06d414d6d83e702a3dad5f36452a5781cefa9caf0dfad232dc88edd6f4",
+        "mask_hash": "47eda198d99419c3aa80cb0420bcdf4f707a5238567cdeb4c621c2a8215e328c",
+        "png_hash": "549c94b1c645eec6742468766ba62a8be975137dbfcaffb7bc8f40617d2206de",
+        "shape": [
+          8,
+          3,
+          128,
+          128
+        ],
+        "valid_pixels_layers": 49152
+      },
+      "render_ms": {
+        "draft_median": 21.0761105,
+        "candidate_median": 14.655500499999999,
+        "reduction_percent": 30.46392264834634,
+        "n_per_arm": 10
+      },
+      "render_to_png_ms": {
+        "draft_median": 23.992185,
+        "candidate_median": 17.716518999999998,
+        "reduction_percent": 26.15712574740484,
+        "n_per_arm": 10
+      }
+    }
+  ],
+  "peak_rss_kib": {
+    "draft_a": 88900,
+    "candidate_a": 104284,
+    "candidate_b": 105660,
+    "draft_b": 103876
+  }
+}

@@ -1,0 +1,3077 @@
+{
+  "scope": "Controlled omission of first annotation from genuine public pairs, not naturally missing labels; fresh outputs; complete-pair controls",
+  "results": [
+    {
+      "group": "s1",
+      "all_labels_present": false,
+      "arm": "upstream",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:00,528 - INFO - Discovering samples in <temporary-run>/s1_False\n2026-12-18 07:32:00,529 - WARNING - No label found for s1_z3456_y2496_x3648.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 16.30it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 16.22it/s]\n2026-12-18 07:32:00,660 - INFO - Found 1 samples\n2026-12-18 07:32:00,661 - INFO - Sample shape: (172, 172, 172) (3D)\n2026-12-18 07:32:00,661 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:00,661 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:00,661 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:00,750 - INFO - Data type: uint8\n2026-12-18 07:32:00,750 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:00,750 - INFO - Images:\n2026-12-18 07:32:00,755 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:00,756 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:00,756 - INFO - Labels:\n2026-12-18 07:32:00,757 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:00,758 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:00,758 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]2026-12-18 07:32:00,872 - WARNING - Sample 1: error: operands could not be broadcast together with remapped shapes [original->remapped]: (172,172,172)  and requested shape (0,172,172)\n\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  8.81it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  8.80it/s]\n2026-12-18 07:32:00,873 - WARNING - 1 samples had errors\n2026-12-18 07:32:00,873 - INFO - Saved mapping to <temporary-run>/s1_False_upstream/samples_mapping.json\n2026-12-18 07:32:00,873 - INFO - ==================================================\n2026-12-18 07:32:00,873 - INFO - Conversion complete!\n2026-12-18 07:32:00,873 - INFO -   Output: <temporary-run>/s1_False_upstream\n2026-12-18 07:32:00,873 - INFO -   Images: <temporary-run>/s1_False_upstream/images/volume.zarr\n2026-12-18 07:32:00,873 - INFO -   Labels: <temporary-run>/s1_False_upstream/labels/volume_fiber.zarr\n2026-12-18 07:32:00,873 - INFO -   Mapping: <temporary-run>/s1_False_upstream/samples_mapping.json\n2026-12-18 07:32:00,873 - INFO -   Resolution levels: 2\n2026-12-18 07:32:00,873 - INFO -   Splits: 0 train, 1 val, 0 unassigned\n2026-12-18 07:32:00,873 - INFO -   Labels: All 1 samples have labels\n",
+      "mapping_bounds": false,
+      "dense_positions": false,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 5086874,
+          "sha256": "080acf35a507ac9849cfcba47dc2ad83e01b75663a516279c8b9d243b719643e",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 635851,
+          "sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+          "total_voxels": 2097152
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 993374,
+          "sha256": "080acf35a507ac9849cfcba47dc2ad83e01b75663a516279c8b9d243b719643e",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 124322,
+          "sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+          "total_voxels": 2097152
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 0,
+          "exact": false
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 0,
+          "exact": false
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s1_False",
+          "num_samples": 1
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            1,
+            1,
+            1
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            172,
+            172,
+            172
+          ],
+          "gap_size": 84,
+          "volume_shape": [
+            256,
+            256,
+            256
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 1,
+            "filename": "s1_z5952_y2496_x4224.tif",
+            "zarr_position": [
+              256,
+              0,
+              0
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1952214113222735,
+            "original_coords": {
+              "segment": "s1",
+              "z": 5952,
+              "y": 2496,
+              "x": 4224
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s1",
+      "all_labels_present": false,
+      "arm": "fast_only",
+      "exit": 1,
+      "reported_complete": false,
+      "log": "2026-12-18 07:32:01,932 - INFO - Discovering samples in <temporary-run>/s1_False\n2026-12-18 07:32:01,941 - WARNING - No label found for s1_z3456_y2496_x3648.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 64.51it/s]\n2026-12-18 07:32:01,980 - INFO - Found 1 samples\n2026-12-18 07:32:01,980 - INFO - Sample shape: (172, 172, 172) (3D)\n2026-12-18 07:32:01,980 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:01,981 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:01,981 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:01,981 - INFO - Data type: uint8\n2026-12-18 07:32:01,981 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:01,981 - INFO - Images:\n2026-12-18 07:32:01,983 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:01,984 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:01,985 - INFO - Labels:\n2026-12-18 07:32:01,987 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:01,987 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:01,987 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]2026-12-18 07:32:02,108 - WARNING - Sample 1: error: operands could not be broadcast together with remapped shapes [original->remapped]: (172,172,172)  and requested shape (0,172,172)\n\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  8.32it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  8.31it/s]\nTraceback (most recent call last):\n  File \"<source>/candidate.py\", line 912, in <module>\n    main()\n  File \"<source>/candidate.py\", line 873, in main\n    raise RuntimeError(\nRuntimeError: 1 samples failed during writing; incomplete output, no mapping published\n"
+    },
+    {
+      "group": "s1",
+      "all_labels_present": false,
+      "arm": "dense_default",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:02,582 - INFO - Discovering samples in <temporary-run>/s1_False\n2026-12-18 07:32:02,588 - WARNING - No label found for s1_z3456_y2496_x3648.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 19.11it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 19.08it/s]\n2026-12-18 07:32:02,703 - INFO - Found 1 samples\n2026-12-18 07:32:02,703 - INFO - Sample shape: (172, 172, 172) (3D)\n2026-12-18 07:32:02,703 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:02,703 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:02,703 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:02,783 - INFO - Data type: uint8\n2026-12-18 07:32:02,783 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:02,783 - INFO - Images:\n2026-12-18 07:32:02,786 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:02,788 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:02,788 - INFO - Labels:\n2026-12-18 07:32:02,789 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:02,789 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:02,789 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  2.99it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  2.98it/s]\n2026-12-18 07:32:03,126 - INFO - Saved mapping to <temporary-run>/s1_False_dense_default/samples_mapping.json\n2026-12-18 07:32:03,126 - INFO - ==================================================\n2026-12-18 07:32:03,126 - INFO - Conversion complete!\n2026-12-18 07:32:03,126 - INFO -   Output: <temporary-run>/s1_False_dense_default\n2026-12-18 07:32:03,126 - INFO -   Images: <temporary-run>/s1_False_dense_default/images/volume.zarr\n2026-12-18 07:32:03,126 - INFO -   Labels: <temporary-run>/s1_False_dense_default/labels/volume_fiber.zarr\n2026-12-18 07:32:03,126 - INFO -   Mapping: <temporary-run>/s1_False_dense_default/samples_mapping.json\n2026-12-18 07:32:03,126 - INFO -   Resolution levels: 2\n2026-12-18 07:32:03,126 - INFO -   Splits: 0 train, 1 val, 0 unassigned\n2026-12-18 07:32:03,126 - INFO -   Labels: All 1 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "87c13278c63183cb21090cf9562990abf86bdfb8ea4014bb22dfa60cf7bc5546",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "ba65efb652c28c10ca2fc26d934dcfde6ec2bf1b4b87554c087c45f99bd3e875",
+          "total_voxels": 2097152
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "23a5b2db4eb447d6b6409ef800d03d70cdeae4d17f6da266808a039940340fb3",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "e84d16bac99c373675aa7fe839f77d6865808502b15e544c86d4065e49481687",
+          "total_voxels": 2097152
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s1_False",
+          "num_samples": 1
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            1,
+            1,
+            1
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            172,
+            172,
+            172
+          ],
+          "gap_size": 84,
+          "volume_shape": [
+            256,
+            256,
+            256
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s1_z5952_y2496_x4224.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1952214113222735,
+            "original_coords": {
+              "segment": "s1",
+              "z": 5952,
+              "y": 2496,
+              "x": 4224
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [],
+          "val": [
+            0
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s1",
+      "all_labels_present": false,
+      "arm": "dense_fast",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:04,096 - INFO - Discovering samples in <temporary-run>/s1_False\n2026-12-18 07:32:04,101 - WARNING - No label found for s1_z3456_y2496_x3648.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 65.82it/s]\n2026-12-18 07:32:04,144 - INFO - Found 1 samples\n2026-12-18 07:32:04,144 - INFO - Sample shape: (172, 172, 172) (3D)\n2026-12-18 07:32:04,144 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:04,144 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:04,144 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:04,144 - INFO - Data type: uint8\n2026-12-18 07:32:04,144 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:04,144 - INFO - Images:\n2026-12-18 07:32:04,149 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:04,163 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:04,164 - INFO - Labels:\n2026-12-18 07:32:04,166 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:04,167 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:04,167 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.37it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.37it/s]\n2026-12-18 07:32:04,467 - INFO - Saved mapping to <temporary-run>/s1_False_dense_fast/samples_mapping.json\n2026-12-18 07:32:04,467 - INFO - ==================================================\n2026-12-18 07:32:04,467 - INFO - Conversion complete!\n2026-12-18 07:32:04,467 - INFO -   Output: <temporary-run>/s1_False_dense_fast\n2026-12-18 07:32:04,467 - INFO -   Images: <temporary-run>/s1_False_dense_fast/images/volume.zarr\n2026-12-18 07:32:04,467 - INFO -   Labels: <temporary-run>/s1_False_dense_fast/labels/volume_fiber.zarr\n2026-12-18 07:32:04,467 - INFO -   Mapping: <temporary-run>/s1_False_dense_fast/samples_mapping.json\n2026-12-18 07:32:04,467 - INFO -   Resolution levels: 2\n2026-12-18 07:32:04,467 - INFO -   Splits: 0 train, 1 val, 0 unassigned\n2026-12-18 07:32:04,467 - INFO -   Labels: All 1 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "87c13278c63183cb21090cf9562990abf86bdfb8ea4014bb22dfa60cf7bc5546",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "ba65efb652c28c10ca2fc26d934dcfde6ec2bf1b4b87554c087c45f99bd3e875",
+          "total_voxels": 2097152
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "23a5b2db4eb447d6b6409ef800d03d70cdeae4d17f6da266808a039940340fb3",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "e84d16bac99c373675aa7fe839f77d6865808502b15e544c86d4065e49481687",
+          "total_voxels": 2097152
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s1_False",
+          "num_samples": 1
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            1,
+            1,
+            1
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            172,
+            172,
+            172
+          ],
+          "gap_size": 84,
+          "volume_shape": [
+            256,
+            256,
+            256
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s1_z5952_y2496_x4224.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1952214113222735,
+            "original_coords": {
+              "segment": "s1",
+              "z": 5952,
+              "y": 2496,
+              "x": 4224
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [],
+          "val": [
+            0
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s1",
+      "all_labels_present": true,
+      "arm": "upstream",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:05,547 - INFO - Discovering samples in <temporary-run>/s1_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  9.86it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  8.88it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  9.00it/s]\n2026-12-18 07:32:05,776 - INFO - Found 2 samples\n2026-12-18 07:32:05,776 - INFO - Sample shape: (172, 172, 172) (3D)\n2026-12-18 07:32:05,776 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:05,776 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:05,776 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:05,865 - INFO - Data type: uint8\n2026-12-18 07:32:05,866 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:05,866 - INFO - Images:\n2026-12-18 07:32:05,869 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:05,870 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:05,870 - INFO - Labels:\n2026-12-18 07:32:05,871 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:05,871 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:05,872 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  3.36it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.38it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.38it/s]\n2026-12-18 07:32:06,465 - INFO - Saved mapping to <temporary-run>/s1_True_upstream/samples_mapping.json\n2026-12-18 07:32:06,465 - INFO - ==================================================\n2026-12-18 07:32:06,465 - INFO - Conversion complete!\n2026-12-18 07:32:06,465 - INFO -   Output: <temporary-run>/s1_True_upstream\n2026-12-18 07:32:06,465 - INFO -   Images: <temporary-run>/s1_True_upstream/images/volume.zarr\n2026-12-18 07:32:06,465 - INFO -   Labels: <temporary-run>/s1_True_upstream/labels/volume_fiber.zarr\n2026-12-18 07:32:06,465 - INFO -   Mapping: <temporary-run>/s1_True_upstream/samples_mapping.json\n2026-12-18 07:32:06,465 - INFO -   Resolution levels: 2\n2026-12-18 07:32:06,465 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:06,466 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "e239e90758da2905c371151a11390d0bb9bdec6ed526b5f05655315ecf54d832",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "341725aaf38eb2cde17b36f0125a986d09021166a0f4108c83f3daa1c5fc12b6",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "64a9fb9a95adc6f7e4ea6f709ea0838abc059aa7b44c47a5f2898820f91a7fd5",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "94661aa9b42175c46f25ff6f688a2b63305b118817a68da47b4745dc965696dc",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s1_z3456_y2496_x3648.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z3456_y2496_x3648.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s1_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            172,
+            172,
+            172
+          ],
+          "gap_size": 84,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s1_z3456_y2496_x3648.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.22137476888827398,
+            "original_coords": {
+              "segment": "s1",
+              "z": 3456,
+              "y": 2496,
+              "x": 3648
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s1_z5952_y2496_x4224.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1952214113222735,
+            "original_coords": {
+              "segment": "s1",
+              "z": 5952,
+              "y": 2496,
+              "x": 4224
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s1",
+      "all_labels_present": true,
+      "arm": "fast_only",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:08,695 - INFO - Discovering samples in <temporary-run>/s1_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 29.18it/s]\n2026-12-18 07:32:08,771 - INFO - Found 2 samples\n2026-12-18 07:32:08,771 - INFO - Sample shape: (172, 172, 172) (3D)\n2026-12-18 07:32:08,771 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:08,771 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:08,771 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:08,771 - INFO - Data type: uint8\n2026-12-18 07:32:08,771 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:08,771 - INFO - Images:\n2026-12-18 07:32:08,774 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:08,774 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:08,775 - INFO - Labels:\n2026-12-18 07:32:08,775 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:08,776 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:08,776 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  2.74it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.06it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.01it/s]\n2026-12-18 07:32:09,442 - INFO - Saved mapping to <temporary-run>/s1_True_fast_only/samples_mapping.json\n2026-12-18 07:32:09,443 - INFO - ==================================================\n2026-12-18 07:32:09,443 - INFO - Conversion complete!\n2026-12-18 07:32:09,443 - INFO -   Output: <temporary-run>/s1_True_fast_only\n2026-12-18 07:32:09,443 - INFO -   Images: <temporary-run>/s1_True_fast_only/images/volume.zarr\n2026-12-18 07:32:09,443 - INFO -   Labels: <temporary-run>/s1_True_fast_only/labels/volume_fiber.zarr\n2026-12-18 07:32:09,443 - INFO -   Mapping: <temporary-run>/s1_True_fast_only/samples_mapping.json\n2026-12-18 07:32:09,443 - INFO -   Resolution levels: 2\n2026-12-18 07:32:09,443 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:09,443 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "e239e90758da2905c371151a11390d0bb9bdec6ed526b5f05655315ecf54d832",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "341725aaf38eb2cde17b36f0125a986d09021166a0f4108c83f3daa1c5fc12b6",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "64a9fb9a95adc6f7e4ea6f709ea0838abc059aa7b44c47a5f2898820f91a7fd5",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "94661aa9b42175c46f25ff6f688a2b63305b118817a68da47b4745dc965696dc",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s1_z3456_y2496_x3648.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z3456_y2496_x3648.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s1_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            172,
+            172,
+            172
+          ],
+          "gap_size": 84,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s1_z3456_y2496_x3648.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.22137476888827398,
+            "original_coords": {
+              "segment": "s1",
+              "z": 3456,
+              "y": 2496,
+              "x": 3648
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s1_z5952_y2496_x4224.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1952214113222735,
+            "original_coords": {
+              "segment": "s1",
+              "z": 5952,
+              "y": 2496,
+              "x": 4224
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s1",
+      "all_labels_present": true,
+      "arm": "dense_default",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:11,717 - INFO - Discovering samples in <temporary-run>/s1_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  8.35it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  8.97it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  8.86it/s]\n2026-12-18 07:32:11,952 - INFO - Found 2 samples\n2026-12-18 07:32:11,952 - INFO - Sample shape: (172, 172, 172) (3D)\n2026-12-18 07:32:11,952 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:11,952 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:11,952 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:12,033 - INFO - Data type: uint8\n2026-12-18 07:32:12,033 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:12,033 - INFO - Images:\n2026-12-18 07:32:12,039 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:12,040 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:12,040 - INFO - Labels:\n2026-12-18 07:32:12,044 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:12,044 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:12,045 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  2.80it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.01it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  2.98it/s]\n2026-12-18 07:32:12,718 - INFO - Saved mapping to <temporary-run>/s1_True_dense_default/samples_mapping.json\n2026-12-18 07:32:12,718 - INFO - ==================================================\n2026-12-18 07:32:12,718 - INFO - Conversion complete!\n2026-12-18 07:32:12,718 - INFO -   Output: <temporary-run>/s1_True_dense_default\n2026-12-18 07:32:12,718 - INFO -   Images: <temporary-run>/s1_True_dense_default/images/volume.zarr\n2026-12-18 07:32:12,718 - INFO -   Labels: <temporary-run>/s1_True_dense_default/labels/volume_fiber.zarr\n2026-12-18 07:32:12,718 - INFO -   Mapping: <temporary-run>/s1_True_dense_default/samples_mapping.json\n2026-12-18 07:32:12,718 - INFO -   Resolution levels: 2\n2026-12-18 07:32:12,718 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:12,719 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "e239e90758da2905c371151a11390d0bb9bdec6ed526b5f05655315ecf54d832",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "341725aaf38eb2cde17b36f0125a986d09021166a0f4108c83f3daa1c5fc12b6",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "64a9fb9a95adc6f7e4ea6f709ea0838abc059aa7b44c47a5f2898820f91a7fd5",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "94661aa9b42175c46f25ff6f688a2b63305b118817a68da47b4745dc965696dc",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s1_z3456_y2496_x3648.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z3456_y2496_x3648.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s1_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            172,
+            172,
+            172
+          ],
+          "gap_size": 84,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s1_z3456_y2496_x3648.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.22137476888827398,
+            "original_coords": {
+              "segment": "s1",
+              "z": 3456,
+              "y": 2496,
+              "x": 3648
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s1_z5952_y2496_x4224.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1952214113222735,
+            "original_coords": {
+              "segment": "s1",
+              "z": 5952,
+              "y": 2496,
+              "x": 4224
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s1",
+      "all_labels_present": true,
+      "arm": "dense_fast",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:15,315 - INFO - Discovering samples in <temporary-run>/s1_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 29.26it/s]\n2026-12-18 07:32:15,395 - INFO - Found 2 samples\n2026-12-18 07:32:15,395 - INFO - Sample shape: (172, 172, 172) (3D)\n2026-12-18 07:32:15,395 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:15,395 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:15,395 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:15,395 - INFO - Data type: uint8\n2026-12-18 07:32:15,395 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:15,395 - INFO - Images:\n2026-12-18 07:32:15,399 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:15,401 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:15,401 - INFO - Labels:\n2026-12-18 07:32:15,402 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:15,403 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:15,403 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  2.85it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.05it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.02it/s]\n2026-12-18 07:32:16,067 - INFO - Saved mapping to <temporary-run>/s1_True_dense_fast/samples_mapping.json\n2026-12-18 07:32:16,068 - INFO - ==================================================\n2026-12-18 07:32:16,068 - INFO - Conversion complete!\n2026-12-18 07:32:16,068 - INFO -   Output: <temporary-run>/s1_True_dense_fast\n2026-12-18 07:32:16,068 - INFO -   Images: <temporary-run>/s1_True_dense_fast/images/volume.zarr\n2026-12-18 07:32:16,068 - INFO -   Labels: <temporary-run>/s1_True_dense_fast/labels/volume_fiber.zarr\n2026-12-18 07:32:16,068 - INFO -   Mapping: <temporary-run>/s1_True_dense_fast/samples_mapping.json\n2026-12-18 07:32:16,068 - INFO -   Resolution levels: 2\n2026-12-18 07:32:16,068 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:16,068 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "e239e90758da2905c371151a11390d0bb9bdec6ed526b5f05655315ecf54d832",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "341725aaf38eb2cde17b36f0125a986d09021166a0f4108c83f3daa1c5fc12b6",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "64a9fb9a95adc6f7e4ea6f709ea0838abc059aa7b44c47a5f2898820f91a7fd5",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "94661aa9b42175c46f25ff6f688a2b63305b118817a68da47b4745dc965696dc",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s1_z3456_y2496_x3648.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z3456_y2496_x3648.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s1_z5952_y2496_x4224.tif",
+          "voxels": 5088448,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s1_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            172,
+            172,
+            172
+          ],
+          "gap_size": 84,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s1_z3456_y2496_x3648.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.22137476888827398,
+            "original_coords": {
+              "segment": "s1",
+              "z": 3456,
+              "y": 2496,
+              "x": 3648
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s1_z5952_y2496_x4224.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              172,
+              172,
+              172
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1952214113222735,
+            "original_coords": {
+              "segment": "s1",
+              "z": 5952,
+              "y": 2496,
+              "x": 4224
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s4",
+      "all_labels_present": false,
+      "arm": "upstream",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:18,347 - INFO - Discovering samples in <temporary-run>/s4_False\n2026-12-18 07:32:18,349 - WARNING - No label found for s4_z3328_y1280_x2304.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  6.07it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  6.06it/s]\n2026-12-18 07:32:18,686 - INFO - Found 1 samples\n2026-12-18 07:32:18,686 - INFO - Sample shape: (236, 236, 236) (3D)\n2026-12-18 07:32:18,686 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:18,686 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:18,686 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:18,913 - INFO - Data type: uint8\n2026-12-18 07:32:18,913 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:18,913 - INFO - Images:\n2026-12-18 07:32:18,918 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:18,918 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:18,919 - INFO - Labels:\n2026-12-18 07:32:18,920 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:18,922 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:18,922 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]2026-12-18 07:32:19,235 - WARNING - Sample 1: error: operands could not be broadcast together with remapped shapes [original->remapped]: (236,236,236)  and requested shape (0,236,236)\n\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.20it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.20it/s]\n2026-12-18 07:32:19,236 - WARNING - 1 samples had errors\n2026-12-18 07:32:19,236 - INFO - Saved mapping to <temporary-run>/s4_False_upstream/samples_mapping.json\n2026-12-18 07:32:19,236 - INFO - ==================================================\n2026-12-18 07:32:19,236 - INFO - Conversion complete!\n2026-12-18 07:32:19,236 - INFO -   Output: <temporary-run>/s4_False_upstream\n2026-12-18 07:32:19,236 - INFO -   Images: <temporary-run>/s4_False_upstream/images/volume.zarr\n2026-12-18 07:32:19,237 - INFO -   Labels: <temporary-run>/s4_False_upstream/labels/volume_fiber.zarr\n2026-12-18 07:32:19,237 - INFO -   Mapping: <temporary-run>/s4_False_upstream/samples_mapping.json\n2026-12-18 07:32:19,237 - INFO -   Resolution levels: 2\n2026-12-18 07:32:19,237 - INFO -   Splits: 0 train, 1 val, 0 unassigned\n2026-12-18 07:32:19,237 - INFO -   Labels: All 1 samples have labels\n",
+      "mapping_bounds": false,
+      "dense_positions": false,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 13144250,
+          "sha256": "080acf35a507ac9849cfcba47dc2ad83e01b75663a516279c8b9d243b719643e",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 1643031,
+          "sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+          "total_voxels": 2097152
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 1757933,
+          "sha256": "080acf35a507ac9849cfcba47dc2ad83e01b75663a516279c8b9d243b719643e",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 219680,
+          "sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+          "total_voxels": 2097152
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 0,
+          "exact": false
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 0,
+          "exact": false
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s4_False",
+          "num_samples": 1
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            1,
+            1,
+            1
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            236,
+            236,
+            236
+          ],
+          "gap_size": 20,
+          "volume_shape": [
+            256,
+            256,
+            256
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 1,
+            "filename": "s4_z5888_y2304_x2560.tif",
+            "zarr_position": [
+              256,
+              0,
+              0
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1337415369877154,
+            "original_coords": {
+              "segment": "s4",
+              "z": 5888,
+              "y": 2304,
+              "x": 2560
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s4",
+      "all_labels_present": false,
+      "arm": "fast_only",
+      "exit": 1,
+      "reported_complete": false,
+      "log": "2026-12-18 07:32:20,348 - INFO - Discovering samples in <temporary-run>/s4_False\n2026-12-18 07:32:20,352 - WARNING - No label found for s4_z3328_y1280_x2304.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 24.72it/s]\n2026-12-18 07:32:20,454 - INFO - Found 1 samples\n2026-12-18 07:32:20,454 - INFO - Sample shape: (236, 236, 236) (3D)\n2026-12-18 07:32:20,454 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:20,455 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:20,455 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:20,455 - INFO - Data type: uint8\n2026-12-18 07:32:20,455 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:20,455 - INFO - Images:\n2026-12-18 07:32:20,458 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:20,460 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:20,460 - INFO - Labels:\n2026-12-18 07:32:20,462 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:20,462 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:20,463 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]2026-12-18 07:32:20,766 - WARNING - Sample 1: error: operands could not be broadcast together with remapped shapes [original->remapped]: (236,236,236)  and requested shape (0,236,236)\n\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.30it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.30it/s]\nTraceback (most recent call last):\n  File \"<source>/candidate.py\", line 912, in <module>\n    main()\n  File \"<source>/candidate.py\", line 873, in main\n    raise RuntimeError(\nRuntimeError: 1 samples failed during writing; incomplete output, no mapping published\n"
+    },
+    {
+      "group": "s4",
+      "all_labels_present": false,
+      "arm": "dense_default",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:21,402 - INFO - Discovering samples in <temporary-run>/s4_False\n2026-12-18 07:32:21,403 - WARNING - No label found for s4_z3328_y1280_x2304.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  6.62it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  6.61it/s]\n2026-12-18 07:32:21,712 - INFO - Found 1 samples\n2026-12-18 07:32:21,712 - INFO - Sample shape: (236, 236, 236) (3D)\n2026-12-18 07:32:21,712 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:21,712 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:21,712 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:21,924 - INFO - Data type: uint8\n2026-12-18 07:32:21,925 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:21,925 - INFO - Images:\n2026-12-18 07:32:21,929 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:21,930 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:21,930 - INFO - Labels:\n2026-12-18 07:32:21,932 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:21,933 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:21,933 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  1.20it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  1.20it/s]\n2026-12-18 07:32:22,767 - INFO - Saved mapping to <temporary-run>/s4_False_dense_default/samples_mapping.json\n2026-12-18 07:32:22,767 - INFO - ==================================================\n2026-12-18 07:32:22,767 - INFO - Conversion complete!\n2026-12-18 07:32:22,767 - INFO -   Output: <temporary-run>/s4_False_dense_default\n2026-12-18 07:32:22,767 - INFO -   Images: <temporary-run>/s4_False_dense_default/images/volume.zarr\n2026-12-18 07:32:22,768 - INFO -   Labels: <temporary-run>/s4_False_dense_default/labels/volume_fiber.zarr\n2026-12-18 07:32:22,768 - INFO -   Mapping: <temporary-run>/s4_False_dense_default/samples_mapping.json\n2026-12-18 07:32:22,768 - INFO -   Resolution levels: 2\n2026-12-18 07:32:22,768 - INFO -   Splits: 0 train, 1 val, 0 unassigned\n2026-12-18 07:32:22,768 - INFO -   Labels: All 1 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "ccbccad2387b5dffa7b8d4d155b7fe725f2ec03fee34685be63d4ba1cfdefb86",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "3b2a8b8360fd91f898182a9fa1980bdd684357ce13a2ff778595aefc4a978daf",
+          "total_voxels": 2097152
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "c5230e161f561f5602752bbf6cfd3f32108db30d054704d2d6248894064d2721",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "960c33ca3dd85f540f4eda4c7eba8c13acdb3fbc123a63a94886f52a02a5c1c7",
+          "total_voxels": 2097152
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s4_False",
+          "num_samples": 1
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            1,
+            1,
+            1
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            236,
+            236,
+            236
+          ],
+          "gap_size": 20,
+          "volume_shape": [
+            256,
+            256,
+            256
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s4_z5888_y2304_x2560.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1337415369877154,
+            "original_coords": {
+              "segment": "s4",
+              "z": 5888,
+              "y": 2304,
+              "x": 2560
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [],
+          "val": [
+            0
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s4",
+      "all_labels_present": false,
+      "arm": "dense_fast",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:23,905 - INFO - Discovering samples in <temporary-run>/s4_False\n2026-12-18 07:32:23,906 - WARNING - No label found for s4_z3328_y1280_x2304.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 33.41it/s]\n2026-12-18 07:32:23,972 - INFO - Found 1 samples\n2026-12-18 07:32:23,972 - INFO - Sample shape: (236, 236, 236) (3D)\n2026-12-18 07:32:23,972 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:23,972 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:23,972 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:23,972 - INFO - Data type: uint8\n2026-12-18 07:32:23,973 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:23,973 - INFO - Images:\n2026-12-18 07:32:23,975 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:23,976 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:23,976 - INFO - Labels:\n2026-12-18 07:32:23,977 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:23,978 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:23,978 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  1.42it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  1.42it/s]\n2026-12-18 07:32:24,685 - INFO - Saved mapping to <temporary-run>/s4_False_dense_fast/samples_mapping.json\n2026-12-18 07:32:24,685 - INFO - ==================================================\n2026-12-18 07:32:24,686 - INFO - Conversion complete!\n2026-12-18 07:32:24,686 - INFO -   Output: <temporary-run>/s4_False_dense_fast\n2026-12-18 07:32:24,686 - INFO -   Images: <temporary-run>/s4_False_dense_fast/images/volume.zarr\n2026-12-18 07:32:24,686 - INFO -   Labels: <temporary-run>/s4_False_dense_fast/labels/volume_fiber.zarr\n2026-12-18 07:32:24,686 - INFO -   Mapping: <temporary-run>/s4_False_dense_fast/samples_mapping.json\n2026-12-18 07:32:24,686 - INFO -   Resolution levels: 2\n2026-12-18 07:32:24,686 - INFO -   Splits: 0 train, 1 val, 0 unassigned\n2026-12-18 07:32:24,686 - INFO -   Labels: All 1 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "ccbccad2387b5dffa7b8d4d155b7fe725f2ec03fee34685be63d4ba1cfdefb86",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "3b2a8b8360fd91f898182a9fa1980bdd684357ce13a2ff778595aefc4a978daf",
+          "total_voxels": 2097152
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "c5230e161f561f5602752bbf6cfd3f32108db30d054704d2d6248894064d2721",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "960c33ca3dd85f540f4eda4c7eba8c13acdb3fbc123a63a94886f52a02a5c1c7",
+          "total_voxels": 2097152
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s4_False",
+          "num_samples": 1
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            1,
+            1,
+            1
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            236,
+            236,
+            236
+          ],
+          "gap_size": 20,
+          "volume_shape": [
+            256,
+            256,
+            256
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s4_z5888_y2304_x2560.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1337415369877154,
+            "original_coords": {
+              "segment": "s4",
+              "z": 5888,
+              "y": 2304,
+              "x": 2560
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [],
+          "val": [
+            0
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s4",
+      "all_labels_present": true,
+      "arm": "upstream",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:26,056 - INFO - Discovering samples in <temporary-run>/s4_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  3.51it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.77it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.73it/s]\n2026-12-18 07:32:26,601 - INFO - Found 2 samples\n2026-12-18 07:32:26,601 - INFO - Sample shape: (236, 236, 236) (3D)\n2026-12-18 07:32:26,601 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:26,601 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:26,601 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:26,823 - INFO - Data type: uint8\n2026-12-18 07:32:26,823 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:26,823 - INFO - Images:\n2026-12-18 07:32:26,827 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:26,828 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:26,828 - INFO - Labels:\n2026-12-18 07:32:26,829 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:26,829 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:26,829 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  1.46it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:01<00:00,  1.43it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:01<00:00,  1.44it/s]\n2026-12-18 07:32:28,224 - INFO - Saved mapping to <temporary-run>/s4_True_upstream/samples_mapping.json\n2026-12-18 07:32:28,225 - INFO - ==================================================\n2026-12-18 07:32:28,225 - INFO - Conversion complete!\n2026-12-18 07:32:28,225 - INFO -   Output: <temporary-run>/s4_True_upstream\n2026-12-18 07:32:28,225 - INFO -   Images: <temporary-run>/s4_True_upstream/images/volume.zarr\n2026-12-18 07:32:28,225 - INFO -   Labels: <temporary-run>/s4_True_upstream/labels/volume_fiber.zarr\n2026-12-18 07:32:28,225 - INFO -   Mapping: <temporary-run>/s4_True_upstream/samples_mapping.json\n2026-12-18 07:32:28,225 - INFO -   Resolution levels: 2\n2026-12-18 07:32:28,225 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:28,225 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "f02f723bec892b712f43981a4d85a6d04dcfdf3e1b18958cbc2b95773e91ff6f",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "a83c2857d33449a0071cc4615a310e58bb624eef12cd94a8652f9d972aa04ace",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "191e676581c08ce813abaea10586c0780755d3a529b36d683e2ce68eab705819",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "7c6a021bc2c27cab1c41a9d4742f191797ac2a34187b2dcdb73424bdc1742090",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s4_z3328_y1280_x2304.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z3328_y1280_x2304.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s4_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            236,
+            236,
+            236
+          ],
+          "gap_size": 20,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s4_z3328_y1280_x2304.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.10924870909391905,
+            "original_coords": {
+              "segment": "s4",
+              "z": 3328,
+              "y": 1280,
+              "x": 2304
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s4_z5888_y2304_x2560.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1337415369877154,
+            "original_coords": {
+              "segment": "s4",
+              "z": 5888,
+              "y": 2304,
+              "x": 2560
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s4",
+      "all_labels_present": true,
+      "arm": "fast_only",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:30,706 - INFO - Discovering samples in <temporary-run>/s4_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 16.91it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 16.87it/s]\n2026-12-18 07:32:30,837 - INFO - Found 2 samples\n2026-12-18 07:32:30,837 - INFO - Sample shape: (236, 236, 236) (3D)\n2026-12-18 07:32:30,837 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:30,837 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:30,837 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:30,837 - INFO - Data type: uint8\n2026-12-18 07:32:30,837 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:30,837 - INFO - Images:\n2026-12-18 07:32:30,840 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:30,840 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:30,841 - INFO - Labels:\n2026-12-18 07:32:30,842 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:30,842 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:30,843 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  1.41it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:01<00:00,  1.40it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:01<00:00,  1.40it/s]\n2026-12-18 07:32:32,271 - INFO - Saved mapping to <temporary-run>/s4_True_fast_only/samples_mapping.json\n2026-12-18 07:32:32,271 - INFO - ==================================================\n2026-12-18 07:32:32,271 - INFO - Conversion complete!\n2026-12-18 07:32:32,271 - INFO -   Output: <temporary-run>/s4_True_fast_only\n2026-12-18 07:32:32,271 - INFO -   Images: <temporary-run>/s4_True_fast_only/images/volume.zarr\n2026-12-18 07:32:32,271 - INFO -   Labels: <temporary-run>/s4_True_fast_only/labels/volume_fiber.zarr\n2026-12-18 07:32:32,271 - INFO -   Mapping: <temporary-run>/s4_True_fast_only/samples_mapping.json\n2026-12-18 07:32:32,271 - INFO -   Resolution levels: 2\n2026-12-18 07:32:32,271 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:32,271 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "f02f723bec892b712f43981a4d85a6d04dcfdf3e1b18958cbc2b95773e91ff6f",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "a83c2857d33449a0071cc4615a310e58bb624eef12cd94a8652f9d972aa04ace",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "191e676581c08ce813abaea10586c0780755d3a529b36d683e2ce68eab705819",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "7c6a021bc2c27cab1c41a9d4742f191797ac2a34187b2dcdb73424bdc1742090",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s4_z3328_y1280_x2304.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z3328_y1280_x2304.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s4_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            236,
+            236,
+            236
+          ],
+          "gap_size": 20,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s4_z3328_y1280_x2304.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.10924870909391905,
+            "original_coords": {
+              "segment": "s4",
+              "z": 3328,
+              "y": 1280,
+              "x": 2304
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s4_z5888_y2304_x2560.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1337415369877154,
+            "original_coords": {
+              "segment": "s4",
+              "z": 5888,
+              "y": 2304,
+              "x": 2560
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s4",
+      "all_labels_present": true,
+      "arm": "dense_default",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:35,377 - INFO - Discovering samples in <temporary-run>/s4_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  2.59it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  2.98it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  2.91it/s]\n2026-12-18 07:32:36,072 - INFO - Found 2 samples\n2026-12-18 07:32:36,072 - INFO - Sample shape: (236, 236, 236) (3D)\n2026-12-18 07:32:36,073 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:36,073 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:36,073 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:36,301 - INFO - Data type: uint8\n2026-12-18 07:32:36,301 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:36,301 - INFO - Images:\n2026-12-18 07:32:36,305 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:36,305 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:36,306 - INFO - Labels:\n2026-12-18 07:32:36,306 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:36,307 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:36,307 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  1.28it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:01<00:00,  1.33it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:01<00:00,  1.32it/s]\n2026-12-18 07:32:37,825 - INFO - Saved mapping to <temporary-run>/s4_True_dense_default/samples_mapping.json\n2026-12-18 07:32:37,825 - INFO - ==================================================\n2026-12-18 07:32:37,825 - INFO - Conversion complete!\n2026-12-18 07:32:37,825 - INFO -   Output: <temporary-run>/s4_True_dense_default\n2026-12-18 07:32:37,825 - INFO -   Images: <temporary-run>/s4_True_dense_default/images/volume.zarr\n2026-12-18 07:32:37,825 - INFO -   Labels: <temporary-run>/s4_True_dense_default/labels/volume_fiber.zarr\n2026-12-18 07:32:37,825 - INFO -   Mapping: <temporary-run>/s4_True_dense_default/samples_mapping.json\n2026-12-18 07:32:37,825 - INFO -   Resolution levels: 2\n2026-12-18 07:32:37,825 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:37,825 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "f02f723bec892b712f43981a4d85a6d04dcfdf3e1b18958cbc2b95773e91ff6f",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "a83c2857d33449a0071cc4615a310e58bb624eef12cd94a8652f9d972aa04ace",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "191e676581c08ce813abaea10586c0780755d3a529b36d683e2ce68eab705819",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "7c6a021bc2c27cab1c41a9d4742f191797ac2a34187b2dcdb73424bdc1742090",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s4_z3328_y1280_x2304.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z3328_y1280_x2304.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s4_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            236,
+            236,
+            236
+          ],
+          "gap_size": 20,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s4_z3328_y1280_x2304.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.10924870909391905,
+            "original_coords": {
+              "segment": "s4",
+              "z": 3328,
+              "y": 1280,
+              "x": 2304
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s4_z5888_y2304_x2560.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1337415369877154,
+            "original_coords": {
+              "segment": "s4",
+              "z": 5888,
+              "y": 2304,
+              "x": 2560
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s4",
+      "all_labels_present": true,
+      "arm": "dense_fast",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:40,415 - INFO - Discovering samples in <temporary-run>/s4_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 14.14it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 14.11it/s]\n2026-12-18 07:32:40,565 - INFO - Found 2 samples\n2026-12-18 07:32:40,565 - INFO - Sample shape: (236, 236, 236) (3D)\n2026-12-18 07:32:40,565 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:40,565 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:40,565 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:40,565 - INFO - Data type: uint8\n2026-12-18 07:32:40,565 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:40,565 - INFO - Images:\n2026-12-18 07:32:40,567 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:40,568 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:40,568 - INFO - Labels:\n2026-12-18 07:32:40,569 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:40,570 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:40,570 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  1.24it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:01<00:00,  1.24it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:01<00:00,  1.24it/s]\n2026-12-18 07:32:42,182 - INFO - Saved mapping to <temporary-run>/s4_True_dense_fast/samples_mapping.json\n2026-12-18 07:32:42,182 - INFO - ==================================================\n2026-12-18 07:32:42,182 - INFO - Conversion complete!\n2026-12-18 07:32:42,183 - INFO -   Output: <temporary-run>/s4_True_dense_fast\n2026-12-18 07:32:42,183 - INFO -   Images: <temporary-run>/s4_True_dense_fast/images/volume.zarr\n2026-12-18 07:32:42,183 - INFO -   Labels: <temporary-run>/s4_True_dense_fast/labels/volume_fiber.zarr\n2026-12-18 07:32:42,183 - INFO -   Mapping: <temporary-run>/s4_True_dense_fast/samples_mapping.json\n2026-12-18 07:32:42,183 - INFO -   Resolution levels: 2\n2026-12-18 07:32:42,183 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:42,183 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "f02f723bec892b712f43981a4d85a6d04dcfdf3e1b18958cbc2b95773e91ff6f",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "a83c2857d33449a0071cc4615a310e58bb624eef12cd94a8652f9d972aa04ace",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "191e676581c08ce813abaea10586c0780755d3a529b36d683e2ce68eab705819",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "7c6a021bc2c27cab1c41a9d4742f191797ac2a34187b2dcdb73424bdc1742090",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s4_z3328_y1280_x2304.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z3328_y1280_x2304.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s4_z5888_y2304_x2560.tif",
+          "voxels": 13144256,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s4_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            236,
+            236,
+            236
+          ],
+          "gap_size": 20,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s4_z3328_y1280_x2304.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.10924870909391905,
+            "original_coords": {
+              "segment": "s4",
+              "z": 3328,
+              "y": 1280,
+              "x": 2304
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s4_z5888_y2304_x2560.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              236,
+              236,
+              236
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1337415369877154,
+            "original_coords": {
+              "segment": "s4",
+              "z": 5888,
+              "y": 2304,
+              "x": 2560
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s5",
+      "all_labels_present": false,
+      "arm": "upstream",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:44,930 - INFO - Discovering samples in <temporary-run>/s5_False\n2026-12-18 07:32:44,931 - WARNING - No label found for s5_z6190_y3230_x3230.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 15.10it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 15.07it/s]\n2026-12-18 07:32:45,071 - INFO - Found 1 samples\n2026-12-18 07:32:45,071 - INFO - Sample shape: (170, 170, 170) (3D)\n2026-12-18 07:32:45,071 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:45,071 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:45,071 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:45,153 - INFO - Data type: uint8\n2026-12-18 07:32:45,153 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:45,154 - INFO - Images:\n2026-12-18 07:32:45,157 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:45,158 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:45,158 - INFO - Labels:\n2026-12-18 07:32:45,159 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:45,160 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:45,160 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]2026-12-18 07:32:45,271 - WARNING - Sample 1: error: operands could not be broadcast together with remapped shapes [original->remapped]: (170,170,170)  and requested shape (0,170,170)\n\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  9.05it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  9.04it/s]\n2026-12-18 07:32:45,273 - WARNING - 1 samples had errors\n2026-12-18 07:32:45,273 - INFO - Saved mapping to <temporary-run>/s5_False_upstream/samples_mapping.json\n2026-12-18 07:32:45,273 - INFO - ==================================================\n2026-12-18 07:32:45,273 - INFO - Conversion complete!\n2026-12-18 07:32:45,274 - INFO -   Output: <temporary-run>/s5_False_upstream\n2026-12-18 07:32:45,274 - INFO -   Images: <temporary-run>/s5_False_upstream/images/volume.zarr\n2026-12-18 07:32:45,274 - INFO -   Labels: <temporary-run>/s5_False_upstream/labels/volume_fiber.zarr\n2026-12-18 07:32:45,274 - INFO -   Mapping: <temporary-run>/s5_False_upstream/samples_mapping.json\n2026-12-18 07:32:45,274 - INFO -   Resolution levels: 2\n2026-12-18 07:32:45,274 - INFO -   Splits: 0 train, 1 val, 0 unassigned\n2026-12-18 07:32:45,274 - INFO -   Labels: All 1 samples have labels\n",
+      "mapping_bounds": false,
+      "dense_positions": false,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 4913000,
+          "sha256": "080acf35a507ac9849cfcba47dc2ad83e01b75663a516279c8b9d243b719643e",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 614125,
+          "sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+          "total_voxels": 2097152
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 486642,
+          "sha256": "080acf35a507ac9849cfcba47dc2ad83e01b75663a516279c8b9d243b719643e",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 60906,
+          "sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee",
+          "total_voxels": 2097152
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 0,
+          "exact": false
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 0,
+          "exact": false
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s5_False",
+          "num_samples": 1
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            1,
+            1,
+            1
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            170,
+            170,
+            170
+          ],
+          "gap_size": 86,
+          "volume_shape": [
+            256,
+            256,
+            256
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 1,
+            "filename": "s5_z8990_y3230_x5130.tif",
+            "zarr_position": [
+              256,
+              0,
+              0
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.09905190311418685,
+            "original_coords": {
+              "segment": "s5",
+              "z": 8990,
+              "y": 3230,
+              "x": 5130
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s5",
+      "all_labels_present": false,
+      "arm": "fast_only",
+      "exit": 1,
+      "reported_complete": false,
+      "log": "2026-12-18 07:32:46,243 - INFO - Discovering samples in <temporary-run>/s5_False\n2026-12-18 07:32:46,245 - WARNING - No label found for s5_z6190_y3230_x3230.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 57.88it/s]\n2026-12-18 07:32:46,289 - INFO - Found 1 samples\n2026-12-18 07:32:46,289 - INFO - Sample shape: (170, 170, 170) (3D)\n2026-12-18 07:32:46,289 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:46,289 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:46,289 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:46,289 - INFO - Data type: uint8\n2026-12-18 07:32:46,289 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:46,289 - INFO - Images:\n2026-12-18 07:32:46,293 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:46,293 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:46,294 - INFO - Labels:\n2026-12-18 07:32:46,295 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:46,295 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:46,296 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]2026-12-18 07:32:46,417 - WARNING - Sample 1: error: operands could not be broadcast together with remapped shapes [original->remapped]: (170,170,170)  and requested shape (0,170,170)\n\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  8.28it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  8.27it/s]\nTraceback (most recent call last):\n  File \"<source>/candidate.py\", line 912, in <module>\n    main()\n  File \"<source>/candidate.py\", line 873, in main\n    raise RuntimeError(\nRuntimeError: 1 samples failed during writing; incomplete output, no mapping published\n"
+    },
+    {
+      "group": "s5",
+      "all_labels_present": false,
+      "arm": "dense_default",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:47,029 - INFO - Discovering samples in <temporary-run>/s5_False\n2026-12-18 07:32:47,030 - WARNING - No label found for s5_z6190_y3230_x3230.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 17.62it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 17.55it/s]\n2026-12-18 07:32:47,151 - INFO - Found 1 samples\n2026-12-18 07:32:47,151 - INFO - Sample shape: (170, 170, 170) (3D)\n2026-12-18 07:32:47,151 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:47,151 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:47,151 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:47,238 - INFO - Data type: uint8\n2026-12-18 07:32:47,238 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:47,238 - INFO - Images:\n2026-12-18 07:32:47,241 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:47,243 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:47,243 - INFO - Labels:\n2026-12-18 07:32:47,244 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:47,245 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:47,245 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.71it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.70it/s]\n2026-12-18 07:32:47,516 - INFO - Saved mapping to <temporary-run>/s5_False_dense_default/samples_mapping.json\n2026-12-18 07:32:47,516 - INFO - ==================================================\n2026-12-18 07:32:47,516 - INFO - Conversion complete!\n2026-12-18 07:32:47,516 - INFO -   Output: <temporary-run>/s5_False_dense_default\n2026-12-18 07:32:47,517 - INFO -   Images: <temporary-run>/s5_False_dense_default/images/volume.zarr\n2026-12-18 07:32:47,517 - INFO -   Labels: <temporary-run>/s5_False_dense_default/labels/volume_fiber.zarr\n2026-12-18 07:32:47,517 - INFO -   Mapping: <temporary-run>/s5_False_dense_default/samples_mapping.json\n2026-12-18 07:32:47,517 - INFO -   Resolution levels: 2\n2026-12-18 07:32:47,517 - INFO -   Splits: 0 train, 1 val, 0 unassigned\n2026-12-18 07:32:47,517 - INFO -   Labels: All 1 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "2e74b254b900d67eb62cf9c020ed078042abc512e52d7c2748c067201b8c6363",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "ea82789705b5d03095f18336f05c2b8e753eda59a51e7fadad94ca7f3d4ebd1b",
+          "total_voxels": 2097152
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "71cf40b14acef68e9969581ef3bdaadc56956c7f6040811dd4852d62ee460419",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "6730626ca7f9a248cc662737d64e2b40b95a30c12ded86cd2599970d2fd0fbfa",
+          "total_voxels": 2097152
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s5_False",
+          "num_samples": 1
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            1,
+            1,
+            1
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            170,
+            170,
+            170
+          ],
+          "gap_size": 86,
+          "volume_shape": [
+            256,
+            256,
+            256
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s5_z8990_y3230_x5130.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.09905190311418685,
+            "original_coords": {
+              "segment": "s5",
+              "z": 8990,
+              "y": 3230,
+              "x": 5130
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [],
+          "val": [
+            0
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s5",
+      "all_labels_present": false,
+      "arm": "dense_fast",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:48,518 - INFO - Discovering samples in <temporary-run>/s5_False\n2026-12-18 07:32:48,520 - WARNING - No label found for s5_z6190_y3230_x3230.tif, skipping\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 59.32it/s]\n2026-12-18 07:32:48,561 - INFO - Found 1 samples\n2026-12-18 07:32:48,561 - INFO - Sample shape: (170, 170, 170) (3D)\n2026-12-18 07:32:48,561 - INFO - Grid layout: (1, 1, 1)\n2026-12-18 07:32:48,562 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:48,562 - INFO - Volume shape: (256, 256, 256)\n2026-12-18 07:32:48,562 - INFO - Data type: uint8\n2026-12-18 07:32:48,562 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:48,562 - INFO - Images:\n2026-12-18 07:32:48,564 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:48,565 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:48,565 - INFO - Labels:\n2026-12-18 07:32:48,566 - INFO -   Level 0: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:48,567 - INFO -   Level 1: shape=(128, 128, 128), chunks=(64, 64, 64)\n2026-12-18 07:32:48,567 - INFO - Writing 1 samples with 1 workers...\n\nWriting samples:   0%|          | 0/1 [00:00<?, ?it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.36it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:00<00:00,  3.35it/s]\n2026-12-18 07:32:48,866 - INFO - Saved mapping to <temporary-run>/s5_False_dense_fast/samples_mapping.json\n2026-12-18 07:32:48,867 - INFO - ==================================================\n2026-12-18 07:32:48,867 - INFO - Conversion complete!\n2026-12-18 07:32:48,867 - INFO -   Output: <temporary-run>/s5_False_dense_fast\n2026-12-18 07:32:48,867 - INFO -   Images: <temporary-run>/s5_False_dense_fast/images/volume.zarr\n2026-12-18 07:32:48,867 - INFO -   Labels: <temporary-run>/s5_False_dense_fast/labels/volume_fiber.zarr\n2026-12-18 07:32:48,867 - INFO -   Mapping: <temporary-run>/s5_False_dense_fast/samples_mapping.json\n2026-12-18 07:32:48,867 - INFO -   Resolution levels: 2\n2026-12-18 07:32:48,867 - INFO -   Splits: 0 train, 1 val, 0 unassigned\n2026-12-18 07:32:48,867 - INFO -   Labels: All 1 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "2e74b254b900d67eb62cf9c020ed078042abc512e52d7c2748c067201b8c6363",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "ea82789705b5d03095f18336f05c2b8e753eda59a51e7fadad94ca7f3d4ebd1b",
+          "total_voxels": 2097152
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "71cf40b14acef68e9969581ef3bdaadc56956c7f6040811dd4852d62ee460419",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "6730626ca7f9a248cc662737d64e2b40b95a30c12ded86cd2599970d2fd0fbfa",
+          "total_voxels": 2097152
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s5_False",
+          "num_samples": 1
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            1,
+            1,
+            1
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            170,
+            170,
+            170
+          ],
+          "gap_size": 86,
+          "volume_shape": [
+            256,
+            256,
+            256
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s5_z8990_y3230_x5130.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.09905190311418685,
+            "original_coords": {
+              "segment": "s5",
+              "z": 8990,
+              "y": 3230,
+              "x": 5130
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [],
+          "val": [
+            0
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s5",
+      "all_labels_present": true,
+      "arm": "upstream",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:49,999 - INFO - Discovering samples in <temporary-run>/s5_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  7.26it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  8.09it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  7.94it/s]\n2026-12-18 07:32:50,261 - INFO - Found 2 samples\n2026-12-18 07:32:50,261 - INFO - Sample shape: (170, 170, 170) (3D)\n2026-12-18 07:32:50,261 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:50,261 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:50,261 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:50,341 - INFO - Data type: uint8\n2026-12-18 07:32:50,341 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:50,341 - INFO - Images:\n2026-12-18 07:32:50,345 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:50,346 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:50,346 - INFO - Labels:\n2026-12-18 07:32:50,347 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:50,348 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:50,348 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  3.43it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.56it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.54it/s]\n2026-12-18 07:32:50,915 - INFO - Saved mapping to <temporary-run>/s5_True_upstream/samples_mapping.json\n2026-12-18 07:32:50,915 - INFO - ==================================================\n2026-12-18 07:32:50,915 - INFO - Conversion complete!\n2026-12-18 07:32:50,915 - INFO -   Output: <temporary-run>/s5_True_upstream\n2026-12-18 07:32:50,915 - INFO -   Images: <temporary-run>/s5_True_upstream/images/volume.zarr\n2026-12-18 07:32:50,915 - INFO -   Labels: <temporary-run>/s5_True_upstream/labels/volume_fiber.zarr\n2026-12-18 07:32:50,915 - INFO -   Mapping: <temporary-run>/s5_True_upstream/samples_mapping.json\n2026-12-18 07:32:50,915 - INFO -   Resolution levels: 2\n2026-12-18 07:32:50,915 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:50,915 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "9ca05f8b1f43a0a10a53d869a58c1efc2b6c8916c16f9cdea4dc68a134de860a",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "8401eb20081b19162803504561980563b1724a9309449fe360ccc227bb5d0058",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "aff4a8d3a178d38d7699a9e445f0877d0ec4c9d17f4ee966e925d085c3fa5ea3",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "6a788fb765e2df4c5eb4ee87465a1f33913b99892248d57eec141592bc5473e4",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s5_z6190_y3230_x3230.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z6190_y3230_x3230.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s5_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            170,
+            170,
+            170
+          ],
+          "gap_size": 86,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s5_z6190_y3230_x3230.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1134335436596784,
+            "original_coords": {
+              "segment": "s5",
+              "z": 6190,
+              "y": 3230,
+              "x": 3230
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s5_z8990_y3230_x5130.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.09905190311418685,
+            "original_coords": {
+              "segment": "s5",
+              "z": 8990,
+              "y": 3230,
+              "x": 5130
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s5",
+      "all_labels_present": true,
+      "arm": "fast_only",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:53,292 - INFO - Discovering samples in <temporary-run>/s5_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 29.94it/s]\n2026-12-18 07:32:53,369 - INFO - Found 2 samples\n2026-12-18 07:32:53,370 - INFO - Sample shape: (170, 170, 170) (3D)\n2026-12-18 07:32:53,370 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:53,370 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:53,370 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:53,370 - INFO - Data type: uint8\n2026-12-18 07:32:53,370 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:53,370 - INFO - Images:\n2026-12-18 07:32:53,375 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:53,377 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:53,377 - INFO - Labels:\n2026-12-18 07:32:53,378 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:53,379 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:53,379 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  3.38it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.32it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.32it/s]\n2026-12-18 07:32:53,982 - INFO - Saved mapping to <temporary-run>/s5_True_fast_only/samples_mapping.json\n2026-12-18 07:32:53,982 - INFO - ==================================================\n2026-12-18 07:32:53,982 - INFO - Conversion complete!\n2026-12-18 07:32:53,982 - INFO -   Output: <temporary-run>/s5_True_fast_only\n2026-12-18 07:32:53,983 - INFO -   Images: <temporary-run>/s5_True_fast_only/images/volume.zarr\n2026-12-18 07:32:53,983 - INFO -   Labels: <temporary-run>/s5_True_fast_only/labels/volume_fiber.zarr\n2026-12-18 07:32:53,983 - INFO -   Mapping: <temporary-run>/s5_True_fast_only/samples_mapping.json\n2026-12-18 07:32:53,983 - INFO -   Resolution levels: 2\n2026-12-18 07:32:53,983 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:53,983 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "9ca05f8b1f43a0a10a53d869a58c1efc2b6c8916c16f9cdea4dc68a134de860a",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "8401eb20081b19162803504561980563b1724a9309449fe360ccc227bb5d0058",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "aff4a8d3a178d38d7699a9e445f0877d0ec4c9d17f4ee966e925d085c3fa5ea3",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "6a788fb765e2df4c5eb4ee87465a1f33913b99892248d57eec141592bc5473e4",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s5_z6190_y3230_x3230.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z6190_y3230_x3230.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s5_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            170,
+            170,
+            170
+          ],
+          "gap_size": 86,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s5_z6190_y3230_x3230.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1134335436596784,
+            "original_coords": {
+              "segment": "s5",
+              "z": 6190,
+              "y": 3230,
+              "x": 3230
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s5_z8990_y3230_x5130.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.09905190311418685,
+            "original_coords": {
+              "segment": "s5",
+              "z": 8990,
+              "y": 3230,
+              "x": 5130
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s5",
+      "all_labels_present": true,
+      "arm": "dense_default",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:32:56,291 - INFO - Discovering samples in <temporary-run>/s5_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  8.46it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  9.26it/s]\n2026-12-18 07:32:56,515 - INFO - Found 2 samples\n2026-12-18 07:32:56,515 - INFO - Sample shape: (170, 170, 170) (3D)\n2026-12-18 07:32:56,515 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:32:56,515 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:32:56,515 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:32:56,600 - INFO - Data type: uint8\n2026-12-18 07:32:56,600 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:32:56,600 - INFO - Images:\n2026-12-18 07:32:56,604 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:56,604 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:56,605 - INFO - Labels:\n2026-12-18 07:32:56,605 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:32:56,606 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:32:56,606 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  3.15it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  2.86it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  2.90it/s]\n2026-12-18 07:32:57,299 - INFO - Saved mapping to <temporary-run>/s5_True_dense_default/samples_mapping.json\n2026-12-18 07:32:57,299 - INFO - ==================================================\n2026-12-18 07:32:57,299 - INFO - Conversion complete!\n2026-12-18 07:32:57,299 - INFO -   Output: <temporary-run>/s5_True_dense_default\n2026-12-18 07:32:57,299 - INFO -   Images: <temporary-run>/s5_True_dense_default/images/volume.zarr\n2026-12-18 07:32:57,299 - INFO -   Labels: <temporary-run>/s5_True_dense_default/labels/volume_fiber.zarr\n2026-12-18 07:32:57,299 - INFO -   Mapping: <temporary-run>/s5_True_dense_default/samples_mapping.json\n2026-12-18 07:32:57,299 - INFO -   Resolution levels: 2\n2026-12-18 07:32:57,299 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:32:57,299 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "9ca05f8b1f43a0a10a53d869a58c1efc2b6c8916c16f9cdea4dc68a134de860a",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "8401eb20081b19162803504561980563b1724a9309449fe360ccc227bb5d0058",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "aff4a8d3a178d38d7699a9e445f0877d0ec4c9d17f4ee966e925d085c3fa5ea3",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "6a788fb765e2df4c5eb4ee87465a1f33913b99892248d57eec141592bc5473e4",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s5_z6190_y3230_x3230.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z6190_y3230_x3230.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s5_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            170,
+            170,
+            170
+          ],
+          "gap_size": 86,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s5_z6190_y3230_x3230.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1134335436596784,
+            "original_coords": {
+              "segment": "s5",
+              "z": 6190,
+              "y": 3230,
+              "x": 3230
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s5_z8990_y3230_x5130.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.09905190311418685,
+            "original_coords": {
+              "segment": "s5",
+              "z": 8990,
+              "y": 3230,
+              "x": 5130
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    },
+    {
+      "group": "s5",
+      "all_labels_present": true,
+      "arm": "dense_fast",
+      "exit": 0,
+      "reported_complete": true,
+      "log": "2026-12-18 07:33:00,107 - INFO - Discovering samples in <temporary-run>/s5_True\n\nDiscovering samples:   0%|          | 0/2 [00:00<?, ?it/s]\nDiscovering samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00, 29.50it/s]\n2026-12-18 07:33:00,183 - INFO - Found 2 samples\n2026-12-18 07:33:00,184 - INFO - Sample shape: (170, 170, 170) (3D)\n2026-12-18 07:33:00,184 - INFO - Grid layout: (2, 2, 2)\n2026-12-18 07:33:00,184 - INFO - Cell size: (256, 256, 256)\n2026-12-18 07:33:00,184 - INFO - Volume shape: (512, 512, 512)\n2026-12-18 07:33:00,184 - INFO - Data type: uint8\n2026-12-18 07:33:00,184 - INFO - Creating OME-Zarr pyramids with 2 levels...\n2026-12-18 07:33:00,184 - INFO - Images:\n2026-12-18 07:33:00,188 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:33:00,189 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:33:00,189 - INFO - Labels:\n2026-12-18 07:33:00,191 - INFO -   Level 0: shape=(512, 512, 512), chunks=(64, 64, 64)\n2026-12-18 07:33:00,192 - INFO -   Level 1: shape=(256, 256, 256), chunks=(64, 64, 64)\n2026-12-18 07:33:00,192 - INFO - Writing 2 samples with 1 workers...\n\nWriting samples:   0%|          | 0/2 [00:00<?, ?it/s]\nWriting samples:  50%|\u2588\u2588\u2588\u2588\u2588     | 1/2 [00:00<00:00,  2.89it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.05it/s]\nWriting samples: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 2/2 [00:00<00:00,  3.02it/s]\n2026-12-18 07:33:00,859 - INFO - Saved mapping to <temporary-run>/s5_True_dense_fast/samples_mapping.json\n2026-12-18 07:33:00,859 - INFO - ==================================================\n2026-12-18 07:33:00,859 - INFO - Conversion complete!\n2026-12-18 07:33:00,866 - INFO -   Output: <temporary-run>/s5_True_dense_fast\n2026-12-18 07:33:00,868 - INFO -   Images: <temporary-run>/s5_True_dense_fast/images/volume.zarr\n2026-12-18 07:33:00,868 - INFO -   Labels: <temporary-run>/s5_True_dense_fast/labels/volume_fiber.zarr\n2026-12-18 07:33:00,868 - INFO -   Mapping: <temporary-run>/s5_True_dense_fast/samples_mapping.json\n2026-12-18 07:33:00,868 - INFO -   Resolution levels: 2\n2026-12-18 07:33:00,868 - INFO -   Splits: 1 train, 1 val, 0 unassigned\n2026-12-18 07:33:00,868 - INFO -   Labels: All 2 samples have labels\n",
+      "mapping_bounds": true,
+      "dense_positions": true,
+      "checks": [
+        {
+          "kind": "images",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "9ca05f8b1f43a0a10a53d869a58c1efc2b6c8916c16f9cdea4dc68a134de860a",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "images",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "8401eb20081b19162803504561980563b1724a9309449fe360ccc227bb5d0058",
+          "total_voxels": 16777216
+        },
+        {
+          "kind": "labels",
+          "level": 0,
+          "mismatches": 0,
+          "sha256": "aff4a8d3a178d38d7699a9e445f0877d0ec4c9d17f4ee966e925d085c3fa5ea3",
+          "total_voxels": 134217728
+        },
+        {
+          "kind": "labels",
+          "level": 1,
+          "mismatches": 0,
+          "sha256": "6a788fb765e2df4c5eb4ee87465a1f33913b99892248d57eec141592bc5473e4",
+          "total_voxels": 16777216
+        }
+      ],
+      "native_reads": [
+        {
+          "kind": "images",
+          "filename": "s5_z6190_y3230_x3230.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z6190_y3230_x3230.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "images",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        },
+        {
+          "kind": "labels",
+          "filename": "s5_z8990_y3230_x5130.tif",
+          "voxels": 4913000,
+          "exact": true
+        }
+      ],
+      "mapping": {
+        "version": "1.0",
+        "source": {
+          "path": "<temporary-run>/s5_True",
+          "num_samples": 2
+        },
+        "target_name": "fiber",
+        "num_levels": 2,
+        "layout": {
+          "type": "3d_grid",
+          "grid_shape": [
+            2,
+            2,
+            2
+          ],
+          "cell_size": [
+            256,
+            256,
+            256
+          ],
+          "sample_shape": [
+            170,
+            170,
+            170
+          ],
+          "gap_size": 86,
+          "volume_shape": [
+            512,
+            512,
+            512
+          ],
+          "chunk_size": [
+            64,
+            64,
+            64
+          ]
+        },
+        "samples": [
+          {
+            "index": 0,
+            "filename": "s5_z6190_y3230_x3230.tif",
+            "zarr_position": [
+              0,
+              0,
+              0
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.1134335436596784,
+            "original_coords": {
+              "segment": "s5",
+              "z": 6190,
+              "y": 3230,
+              "x": 3230
+            },
+            "split": "train"
+          },
+          {
+            "index": 1,
+            "filename": "s5_z8990_y3230_x5130.tif",
+            "zarr_position": [
+              0,
+              0,
+              256
+            ],
+            "sample_shape": [
+              170,
+              170,
+              170
+            ],
+            "has_labels": true,
+            "labeled_ratio": 0.09905190311418685,
+            "original_coords": {
+              "segment": "s5",
+              "z": 8990,
+              "y": 3230,
+              "x": 5130
+            },
+            "split": "val"
+          }
+        ],
+        "splits": {
+          "train": [
+            0
+          ],
+          "val": [
+            1
+          ],
+          "unassigned": []
+        }
+      }
+    }
+  ]
+}

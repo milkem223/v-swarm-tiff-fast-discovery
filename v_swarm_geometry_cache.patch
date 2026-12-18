@@ -1,0 +1,111 @@
+--- a/vc_reader/src/cpp/grid/grid.cpp
++++ b/vc_reader/src/cpp/grid/grid.cpp
+@@ -1,5 +1,6 @@
+ // Surfaces stored as grids of vertices, and sampling volumes along them and along planes.
+ #include "vc_reader/grid.hpp"
++#include "prepared_channels.hpp"
+ 
+ #include "../array.hpp"
+ #include "points.hpp"
+@@ -1207,6 +1208,62 @@
+ 
+ }  // namespace
+ 
++bool samplePreparedChannels(const Surface& surface, const Raster& raster, Request request,
++                            std::int64_t channels, bool channelLast, std::size_t maxGeometryBytes,
++                            float* values, std::int8_t* levels)
++{
++    // This narrow path is only called for a single-level, whole-channel,
++    // CPU-blocking render. All other requests retain the existing path.
++    if (channels < 2 || raster.width <= 0 || raster.height <= 0 ||
++        request.levels.size() != 1 || request.cachedOnly || request.pixels ||
++        request.composite || request.levels.front().cuda || request.offsets.empty())
++        return false;
++    const bool normals = std::any_of(request.offsets.begin(), request.offsets.end(),
++                                     [](float off) { return off != 0; });
++    const std::size_t bytesPerPixel = (normals ? 6 : 3) * sizeof(float);
++    // Check the budget before multiplying width * height * bytes.
++    const std::size_t width = std::size_t(raster.width), height = std::size_t(raster.height);
++    if (height > maxGeometryBytes / bytesPerPixel / width)
++        return false;
++    const std::size_t pixels = width * height;
++    std::vector<float> xyz, nrm;
++    try {
++        xyz.resize(pixels * 3);
++        if (normals) nrm.resize(pixels * 3);
++    } catch (const std::bad_alloc&) {
++        return false;
++    }
++    const auto& impl = SurfaceAccess::of(surface);
++    const auto centre = centreOf(surface, raster);
++    for (std::int64_t c = 0; c < channels; ++c) {
++        request.levels.front().channel = c;
++        request.levels.front().channelLast = channelLast;
++        const auto result = sampleRaster(raster.width, raster.height, request,
++            [&](int i0, int j0, int w, int h, float* p, float* n) {
++                // Preserve the original resampleRect partition and its float
++                // arithmetic. The blocking tile loop uses disjoint rectangles.
++                if (c == 0)
++                    impl.resampleRect(raster, i0, j0, w, h, p, n);
++                for (int j = 0; j < h; ++j) {
++                    const auto at = (std::size_t(j0 + j) * width + i0) * 3;
++                    const auto row = std::size_t(j) * w * 3;
++                    const auto count = std::size_t(w) * 3;
++                    if (c == 0) {
++                        std::copy_n(p + row, count, xyz.data() + at);
++                        if (n) std::copy_n(n + row, count, nrm.data() + at);
++                    } else {
++                        std::copy_n(xyz.data() + at, count, p + row);
++                        if (n) std::copy_n(nrm.data() + at, count, n + row);
++                    }
++                }
++            }, centre.data());
++        std::copy(result.values.begin(), result.values.end(),
++                  values + std::size_t(c) * pixels * request.offsets.size());
++        if (c == 0) std::copy(result.level.begin(), result.level.end(), levels);
++    }
++    return true;
++}
++
+ Result sample(const Surface& surface, const Raster& raster, const Request& request)
+ {
+     checkRequest(request, raster.width, raster.height);
+--- a/vc_reader/src/cpp/sources/surface_reader.cpp
++++ b/vc_reader/src/cpp/sources/surface_reader.cpp
+@@ -6,6 +6,7 @@
+ #include <limits>
+ 
+ #include "vc_reader/grid.hpp"
++#include "../grid/prepared_channels.hpp"
+ #include "vc_reader/tifxyz.hpp"
+ #include "../element_type.hpp"
+ #include "../reader_types.hpp"
+@@ -443,7 +444,14 @@
+         request.levels = {grid::levelFromMap(*array, elementOf(dtype), map)};
+         request.order = target.order;
+         request.offsets = layers;
+-        for (std::int64_t c = 0; c < channels; ++c) {
++        // Account for an additional bounded cache, using no more than an eighth
++        // of the configured working estimate (and at most 8 MiB). Fall back to
++        // the draft's original channel loop when the cache cannot be admitted.
++        const auto geometryBudget = std::min<std::size_t>(s.workBytes / 8, 8u << 20);
++        const bool prepared = perChannel && channels > 1 && s.backend == "cpu" &&
++            grid::samplePreparedChannels(*surface, raster, request, channels, channelLast,
++                                         geometryBudget, values.data(), level.data());
++        if (!prepared) for (std::int64_t c = 0; c < channels; ++c) {
+             if (perChannel) {
+                 request.levels.front().channel = c;
+                 request.levels.front().channelLast = channelLast;
+--- /dev/null
++++ b/vc_reader/src/cpp/grid/prepared_channels.hpp
+@@ -0,0 +1,10 @@
++#pragma once
++#include "vc_reader/grid.hpp"
++
++namespace vcr::grid {
++// CPU-only experiment for a whole-channel blocking render. Return false without
++// writing outputs when the extra point cache would exceed the caller's allowance.
++bool samplePreparedChannels(const Surface&, const Raster&, Request, std::int64_t channels,
++                            bool channelLast, std::size_t maxGeometryBytes,
++                            float* values, std::int8_t* levels);
++}
