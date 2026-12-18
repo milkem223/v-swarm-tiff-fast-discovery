@@ -1,0 +1,12 @@
+{
+  "real_sources/images/s1_z10240_y2560_x2560_0000.tif": "b27a4d1286de6a1dbaffcfb7d4090c6a052d92fec82b2e932021e9bd3a3c7326",
+  "real_sources/images/s1_z10240_y2560_x3200_0000.tif": "c48d852a400082618ff7eb6d176237cd4d5c47205888bbea5a760d7ca76d60e0",
+  "real_sources/labels/s1_z10240_y2560_x2560.tif": "f16a9ebea7196a305a16f18eddfe0f5ce4f2a5a329537b17d2e799c1a29d8b5f",
+  "real_sources/labels/s1_z10240_y2560_x3200.tif": "e424ed9235ecb0af82e4079d43c745aea975d6bc0e59ae96c42d2a45c6085303",
+  "pilot/intact/images/s1_z10240_y2560_x2560.tif": "b27a4d1286de6a1dbaffcfb7d4090c6a052d92fec82b2e932021e9bd3a3c7326",
+  "pilot/intact/images/s1_z10240_y2560_x3200.tif": "c48d852a400082618ff7eb6d176237cd4d5c47205888bbea5a760d7ca76d60e0",
+  "pilot/intact/labels/s1_z10240_y2560_x2560.tif": "f16a9ebea7196a305a16f18eddfe0f5ce4f2a5a329537b17d2e799c1a29d8b5f",
+  "pilot/intact/labels/s1_z10240_y2560_x3200.tif": "e424ed9235ecb0af82e4079d43c745aea975d6bc0e59ae96c42d2a45c6085303",
+  "upstream_file_sha256": "806cdf25f965e6530d6a4c31f2149e82f3c7183f9adfaf147222a4b313d22b3d",
+  "candidate_file_sha256": "b7b2db45adf27e09605a4eed272d72d4e9431bedcb1784dd445daeecc3849fa3"
+}

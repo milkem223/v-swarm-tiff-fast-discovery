@@ -1,0 +1,98 @@
+[
+  {
+    "group": "s1",
+    "kind": "images",
+    "filename": "s1_z3456_y2496_x3648.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/imagesTr/s1_z3456_y2496_x3648_0000.tif",
+    "bytes": 5382485,
+    "sha256": "d6c806e22964decc6bab16fb73277949b46797c24c80292175094f32f7478adf"
+  },
+  {
+    "group": "s1",
+    "kind": "labels",
+    "filename": "s1_z3456_y2496_x3648.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/labelsTr/s1_z3456_y2496_x3648.tif",
+    "bytes": 242251,
+    "sha256": "9a0115e255aac6b581da6ec10b09658cefc1aaf6f8adae3d300fd56c06879bf0"
+  },
+  {
+    "group": "s1",
+    "kind": "images",
+    "filename": "s1_z5952_y2496_x4224.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/imagesTr/s1_z5952_y2496_x4224_0000.tif",
+    "bytes": 5681575,
+    "sha256": "4a22c7045a1146678fd63b1b0a35d9fa78d08610f2209bd1ff1a61c84845e00f"
+  },
+  {
+    "group": "s1",
+    "kind": "labels",
+    "filename": "s1_z5952_y2496_x4224.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/labelsTr/s1_z5952_y2496_x4224.tif",
+    "bytes": 275160,
+    "sha256": "9fad528a37ec2a47f3fa4a6aae7bdea91dbd9616117899bf2113a70003c49a72"
+  },
+  {
+    "group": "s4",
+    "kind": "images",
+    "filename": "s4_z3328_y1280_x2304.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/imagesTr/s4_z3328_y1280_x2304_0000.tif",
+    "bytes": 13187040,
+    "sha256": "7a722efcada27e27515982e051738d53214759ddf663122398e03abcabf17af7"
+  },
+  {
+    "group": "s4",
+    "kind": "labels",
+    "filename": "s4_z3328_y1280_x2304.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/labelsTr/s4_z3328_y1280_x2304.tif",
+    "bytes": 592439,
+    "sha256": "b7019cb91f65b7a049c88b6a5fb147579460e151746c2fc39ac77cce20ce9ae7"
+  },
+  {
+    "group": "s4",
+    "kind": "images",
+    "filename": "s4_z5888_y2304_x2560.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/imagesTr/s4_z5888_y2304_x2560_0000.tif",
+    "bytes": 12350909,
+    "sha256": "37f5e50dee46373f1154e446523da8bc50571abcb6413ca25c9fd11ca389ebd1"
+  },
+  {
+    "group": "s4",
+    "kind": "labels",
+    "filename": "s4_z5888_y2304_x2560.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/labelsTr/s4_z5888_y2304_x2560.tif",
+    "bytes": 580080,
+    "sha256": "62c5507feceaec71e1a35527cf94020c64f17e91914cda8cd0b624e5d2f7e0b2"
+  },
+  {
+    "group": "s5",
+    "kind": "images",
+    "filename": "s5_z6190_y3230_x3230.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/imagesTr/s5_z6190_y3230_x3230_0000.tif",
+    "bytes": 4910827,
+    "sha256": "dd1cfa27a0e269a52aa0a7e289561575521121144b449c0962c027d672098d32"
+  },
+  {
+    "group": "s5",
+    "kind": "labels",
+    "filename": "s5_z6190_y3230_x3230.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/labelsTr/s5_z6190_y3230_x3230.tif",
+    "bytes": 242809,
+    "sha256": "3af5af419de0c9e3f0b603cbd40c4141aee506fde4fb3e4b74d6cec21804e9ca"
+  },
+  {
+    "group": "s5",
+    "kind": "images",
+    "filename": "s5_z8990_y3230_x5130.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/imagesTr/s5_z8990_y3230_x5130_0000.tif",
+    "bytes": 4771854,
+    "sha256": "6887a15598e5e2540faab8afc704e1a48965421867d4fc980eb577a4bd7e83ad"
+  },
+  {
+    "group": "s5",
+    "kind": "labels",
+    "filename": "s5_z8990_y3230_x5130.tif",
+    "url": "https://dl.ash2txt.org/community-uploads/bruniss/nnunet_models/nnUNet_raw/Dataset059_s1_s4_s5_patches_frangiedt/labelsTr/s5_z8990_y3230_x5130.tif",
+    "bytes": 242546,
+    "sha256": "e4bf76ae253366060b769a3f3cffaf910cfe3ffbcc262718e52deef57c2112e4"
+  }
+]

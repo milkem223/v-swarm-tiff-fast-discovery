@@ -1,0 +1,129 @@
+--- a/vesuvius/src/vesuvius/models/preprocessing/pack_tifs_to_sparse_zarr.py
++++ b/vesuvius/src/vesuvius/models/preprocessing/pack_tifs_to_sparse_zarr.py
+@@ -57,6 +57,8 @@
+     # Label validation (computed during discovery)
+     has_labels: bool = True
+     labeled_ratio: float = 0.0
++    discovery_image_dtype: Optional[str] = None
++    discovery_image_shape: Optional[Tuple[int, ...]] = None
+ 
+ 
+ @dataclass
+@@ -96,6 +98,7 @@
+     img_path: Path,
+     labels_dir: Path,
+     split_lookup: Dict[str, str],
++    fast_discovery: bool = False,
+ ) -> Optional[SampleInfo]:
+     """
+     Process a single image/label pair.
+@@ -126,9 +129,17 @@
+         logger.warning(f"No label found for {img_path.name}, skipping")
+         return None
+ 
+-    # Read shape from image
+-    sample_data = images.read(str(img_path))
+-    shape = sample_data.shape
++    # The opt-in path reads metadata only, then validates at actual decode.
++    discovery_image_dtype = None
++    if fast_discovery:
++        with images.open(str(img_path)) as source:
++            shape = tuple(source.shape)
++            if tuple(source.axes) not in (('y', 'x'), ('z', 'y', 'x')):
++                raise ValueError(f"Fast discovery requires scalar 2D/3D TIFF: {img_path}")
++            discovery_image_dtype = str(source.dtype)
++    else:
++        sample_data = images.read(str(img_path))
++        shape = sample_data.shape
+ 
+     # Read label and compute validation metrics
+     label_data = images.read(str(label_path))
+@@ -148,6 +159,8 @@
+         shape=shape,
+         has_labels=has_labels,
+         labeled_ratio=labeled_ratio,
++        discovery_image_dtype=discovery_image_dtype,
++        discovery_image_shape=shape if fast_discovery else None,
+     )
+ 
+ 
+@@ -155,6 +168,7 @@
+     source_dir: Path,
+     splits_json: Optional[Path] = None,
+     num_workers: int = 4,
++    fast_discovery: bool = False,
+ ) -> List[SampleInfo]:
+     """
+     Discover all image/label TIF pairs in source directory.
+@@ -212,6 +226,7 @@
+                 img_path,
+                 labels_dir,
+                 split_lookup,
++                fast_discovery,
+             ): idx
+             for idx, img_path in enumerate(image_files)
+         }
+@@ -548,6 +563,13 @@
+         image_data = images.read(str(sample.image_path))
+         label_data = images.read(str(sample.label_path))
+ 
++        if sample.discovery_image_dtype is not None:
++            if (image_data.shape != sample.discovery_image_shape
++                    or str(image_data.dtype) != sample.discovery_image_dtype):
++                raise ValueError("Decoded image disagrees with discovery metadata")
++            if label_data.shape != image_data.shape:
++                raise ValueError("Image and label shapes disagree")
++
+         # Resize if needed
+         if target_shape is not None and image_data.shape != target_shape:
+             image_data = resize_volume(image_data, target_shape, is_labels=False)
+@@ -722,7 +744,13 @@
+         '--resize-shape', type=str, default=None,
+         help='Target shape for resize (e.g. "384" for cubic or "384,384,384"). If not specified with --resize, uses the most common shape.',
+     )
++    parser.add_argument(
++        '--fast-discovery', action='store_true',
++        help='Read scalar TIFF image metadata without decoding until write; requires fresh output',
++    )
+     args = parser.parse_args()
++    if args.fast_discovery and (args.output.exists() or args.output.is_symlink()):
++        parser.error('--fast-discovery requires a fresh output directory')
+ 
+     # Determine splits file
+     splits_json = args.splits_json
+@@ -733,7 +761,9 @@
+ 
+     # Discover samples
+     logger.info(f"Discovering samples in {args.source}")
+-    samples = discover_samples(args.source, splits_json, num_workers=args.num_workers)
++    samples = discover_samples(
++        args.source, splits_json, num_workers=args.num_workers, fast_discovery=args.fast_discovery
++    )
+ 
+     if not samples:
+         raise ValueError(f"No valid image/label pairs found in {args.source}")
+@@ -794,8 +824,11 @@
+     codec = {'cname': 'zstd', 'level': args.compression_level, 'shuffle': 2}
+ 
+     # Determine dtype from first sample
+-    sample_data = images.read(str(samples[0].image_path))
+-    dtype = str(sample_data.dtype)
++    if args.fast_discovery:
++        dtype = samples[0].discovery_image_dtype
++    else:
++        sample_data = images.read(str(samples[0].image_path))
++        dtype = str(sample_data.dtype)
+     logger.info(f"Data type: {dtype}")
+ 
+     # Create OME-Zarr groups with pyramid structure
+@@ -836,6 +869,10 @@
+                 logger.warning(f"Sample {idx}: {status}")
+ 
+     if errors:
++        if args.fast_discovery:
++            raise RuntimeError(
++                f"{len(errors)} samples failed during writing; incomplete output, no mapping published"
++            )
+         logger.warning(f"{len(errors)} samples had errors")
+ 
+     # Save mapping file
