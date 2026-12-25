@@ -1,5 +1,15 @@
 # Optional metadata-only TIFF discovery for villa
 
+## Converter version and safety
+
+**For new work, do not start with the root `candidate.py`.** Use the experimental `combined_safe.py` inside the [Mission 027 archive](V_Swarm_Mission_027_Validated_Improvements.zip), and read the [Mission 027 notes](MISSION_027.md) first.
+
+**Known risk in earlier versions.** In controlled tests, the earlier combined candidate reported success but wrote incorrect values when images had different data types, or when the label type did not fit the output type. From reading the source, the root `candidate.py` has no check for either case. Without `--fast-discovery`, it can also report completion after a failed write. We have not tested these cases separately on `candidate.py`, and we do not know how often they occur in real datasets.
+
+`combined_safe.py` refuses mixed image types, unsafe label conversions, mismatched shapes and existing output folders, and stops if a write fails. Always use a new output folder. Sample positions can change when annotations are added or removed. It does not protect against power loss or two programs writing to the same output.
+
+The rest of this README describes the earlier discovery version. Its timings do **not** apply to `combined_safe.py`.
+
 An AI-assisted benchmark and review candidate from V Swarm, an Ashborn Research Labs project. This is a **software performance contribution**, not an ink finding or an accepted upstream patch. It keeps the established TIFF-to-sparse-OME-Zarr conversion path and avoids decoding CT voxel payloads during initial shape/dtype discovery. The native reader decodes each CT image at write time instead. Label coverage is still calculated during discovery.
 
 ## What it changes
